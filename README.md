@@ -6,7 +6,7 @@
 
 ## Projects
 
-- **[Life Ledger](https://github.com/zubin-li/life-ledger-deep-review)** — A local-first journal and personal finance app: review spending alongside mood, habits and focus time. Browser, self-hosted, or Mac.
+- **[Life Ledger](https://github.com/zubin-li/life-ledger-deep-review)** — *Understand your past. Shape your future.* Days, money and saved ideas in one private, local-first record, organized with your own AI and turned into weekly and monthly Deep Reviews. Browser, Mac or self-hosted.
 - **[Germany migration dashboard](https://github.com/zubin-li/germany-migration-dashboard)** — Bilingual Destatis dashboard for German migration and naturalisation data, with documented definitions.
 - **[AI commanding heights](https://github.com/zubin-li/ai-commanding-heights-analysis)** — Bilingual interactive research deck on AI profitability, model commoditisation and value capture.
 - **[hermes-antigravity-oauth](https://github.com/zubin-li/hermes-antigravity-oauth)** — Google Antigravity sign-in for Hermes Agent via the official CLI.
