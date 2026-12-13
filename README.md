@@ -1,7 +1,7 @@
 <img src="banner.svg" width="100%" alt="AI changed my life. Now I build with it: private, local-first tools for everyday life.">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=BB4629&center=true&vCenter=true&width=640&lines=Building+local-first+apps+for+everyday+life;Turning+public+data+into+clear+dashboards;Making+AI+agents+easier+to+run" alt="Building local-first apps, data dashboards and AI tooling">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=5F8C7B&center=true&vCenter=true&width=640&lines=Building+local-first+apps+for+everyday+life;Turning+public+data+into+clear+dashboards;Making+AI+agents+easier+to+run" alt="Building local-first apps, data dashboards and AI tooling">
 </p>
 
 ## Projects
