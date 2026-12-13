@@ -1,22 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="AI changed my life. Now I build with it.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Life, rebuilt with AI. I build calm, private tools that make everyday life clearer.">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d12"/><stop offset=".55" stop-color="#17141c"/><stop offset="1" stop-color="#2a1712"/></linearGradient>
-<linearGradient id="ink" x1="0" x2="1"><stop offset="0" stop-color="#f6efe7"/><stop offset=".55" stop-color="#f3c9a8"/><stop offset="1" stop-color="#d9643e"/></linearGradient>
-<radialGradient id="glow" cx=".72" cy=".2" r=".6"><stop offset="0" stop-color="#bb4629" stop-opacity=".28"/><stop offset="1" stop-color="#bb4629" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6e7874"/><stop offset=".55" stop-color="#76918a"/><stop offset="1" stop-color="#86b4a1"/></linearGradient>
+<radialGradient id="glow" cx=".78" cy=".15" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
 <style>
-.k{font:500 14px "SF Mono","JetBrains Mono",Menlo,Consolas,monospace;fill:#d9643e;letter-spacing:4px}
-.t{font:650 60px -apple-system,"SF Pro Display","Segoe UI",Inter,sans-serif;letter-spacing:-1.5px}
-.s{font:400 20px -apple-system,"SF Pro Text","Segoe UI",Inter,sans-serif;fill:#b9b2ab;letter-spacing:.2px}
+.k{font:500 14px "SF Mono","JetBrains Mono",Menlo,Consolas,monospace;fill:#eef3ee;opacity:.85;letter-spacing:5px}
+.t{font:650 62px -apple-system,"SF Pro Display","Segoe UI",Inter,sans-serif;fill:#f6f1e8;letter-spacing:-1.5px}
+.e{font:italic 400 62px "New York","Iowan Old Style",Georgia,serif;fill:#f6f1e8;letter-spacing:-.5px}
+.s{font:400 20px -apple-system,"SF Pro Text","Segoe UI",Inter,sans-serif;fill:#f6f1e8;opacity:.9;letter-spacing:.2px}
 .f{opacity:0;animation:in 1.2s ease-out .15s forwards} .f2{opacity:0;animation:in 1.2s ease-out .5s forwards} .f3{opacity:0;animation:in 1.2s ease-out .85s forwards}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.c{animation:blink 1.1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
 </style></defs>
-<rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/><rect width="1200" height="300" fill="url(#glow)"/>
-<g opacity="0.28"><path fill="#bb4629" d="M0 236 c 150 -22 450 -22 600 0 s 450 22 600 0 c 150 -22 450 -22 600 0 s 450 22 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="18s" repeatCount="indefinite"/></path></g>
-<g opacity="0.22"><path fill="#d9643e" d="M0 258 c 150 -15 450 -15 600 0 s 450 15 600 0 c 150 -15 450 -15 600 0 s 450 15 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="12s" repeatCount="indefinite"/></path></g>
-<g opacity="0.06"><path fill="#f6efe7" d="M0 280 c 150 -10 450 -10 600 0 s 450 10 600 0 c 150 -10 450 -10 600 0 s 450 10 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="24s" repeatCount="indefinite"/></path></g>
-<text x="80" y="92" class="k f">ZUBIN LI  ·  BUILDER</text>
-<text x="78" y="160" class="t f2" fill="url(#ink)">AI changed my life.</text>
-<text x="80" y="204" class="s f3">Now I build with it: private, local-first tools for everyday life<tspan class="c" fill="#d9643e"> ▍</tspan></text>
+<rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#glow)"/>
+<g opacity="0.18"><path fill="#ffffff" d="M0 238 c 150 -20 450 -20 600 0 s 450 20 600 0 c 150 -20 450 -20 600 0 s 450 20 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="18s" repeatCount="indefinite"/></path></g>
+<g opacity="0.28"><path fill="#ffffff" d="M0 260 c 150 -14 450 -14 600 0 s 450 14 600 0 c 150 -14 450 -14 600 0 s 450 14 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="12s" repeatCount="indefinite"/></path></g>
+<g opacity="0.95"><path fill="#ffffff" d="M0 282 c 150 -10 450 -10 600 0 s 450 10 600 0 c 150 -10 450 -10 600 0 s 450 10 600 0 V320 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="24s" repeatCount="indefinite"/></path></g>
+<text x="84" y="88" class="k f">ZUBIN LI</text>
+<text x="80" y="158" class="f2"><tspan class="t">Life, rebuilt </tspan><tspan class="e">with AI.</tspan></text>
+<text x="84" y="200" class="s f3">I build calm, private tools that make everyday life clearer.</text>
 </svg>
